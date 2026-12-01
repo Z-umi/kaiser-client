@@ -1,10 +1,10 @@
 {
   "minecraft": "1.21.11",
   "kaiser": {
-    "version": "Beta 01.12b",
-    "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-beta.jar",
-    "sha1": "307a3acde73f0afd6c67d92b390b41ff25b1dc34",
-    "size": 131563160
+    "version": "Beta 01.12c",
+    "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-beta.jar",
+    "sha1": "0f692efc531d056cbe79e92a546e0237e1b19c22",
+    "size": 131564608
   },
   "launcher": {
     "version": "1.0.19",
@@ -32,112 +32,112 @@
   ],
   "kaiserVersions": {
     "1.21.10": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.10.jar",
-      "sha1": "9830dfc6e3d2d4f138b51206d858db18e38687e2",
-      "size": 131564493
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.10.jar",
+      "sha1": "eaf2a69a038983df8eaa9f4cecda84d5e780f456",
+      "size": 131565941
     },
     "1.21.9": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.9.jar",
-      "sha1": "b1130abdadc938f22db142a1c313120f7fdfc5ba",
-      "size": 131573402
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.9.jar",
+      "sha1": "eaa6d51ed76a5a9c6b4698cef8c8b9a55b1358d6",
+      "size": 131574850
     },
     "1.21.8": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.8.jar",
-      "sha1": "b8f171a5cacf9ac458a69aa2133b38352bd79b3e",
-      "size": 131589469
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.8.jar",
+      "sha1": "652bd94bf1fdd5a6ee97daa45804aee9b405eb87",
+      "size": 131590916
     },
     "1.21.7": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.7.jar",
-      "sha1": "42a471a971085185593e662d67b70dfd3157df97",
-      "size": 131592744
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.7.jar",
+      "sha1": "09915d8f0648ba67f5f03306595d486669b8bb2a",
+      "size": 131594191
     },
     "1.21.6": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.6.jar",
-      "sha1": "787cc0dfa1798c3503a215b47186d701d4e3584b",
-      "size": 131592744
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.6.jar",
+      "sha1": "e51e36a6e406c949cc0ebb05f51a1ae97281c9f0",
+      "size": 131594191
     },
     "1.21.5": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.5.jar",
-      "sha1": "be2f660560cc064f548f77d655352d39472484dd",
-      "size": 131596874
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.5.jar",
+      "sha1": "7904b4675d1e511472a34df35b0dc0e930850378",
+      "size": 131598321
     },
     "1.21.4": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.4.jar",
-      "sha1": "5b2d98453f241980ad615ced59745f0c43f8e69d",
-      "size": 131599994
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.4.jar",
+      "sha1": "957f90ced7a30ebf92e0cf1a949a3ba149902929",
+      "size": 131601441
     },
     "1.21.3": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.3.jar",
-      "sha1": "71acca30e0f69646f7c48402b91b66662da00e90",
-      "size": 131603767
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.3.jar",
+      "sha1": "094e1486a6308ce327befa0c9d93a15b4d0c155c",
+      "size": 131605214
     },
     "1.21.2": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.2.jar",
-      "sha1": "e57ad7922f307df4f447603e6d3ab187e6ffd381",
-      "size": 131603767
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.2.jar",
+      "sha1": "89b4570032b10942fdeeeada164e3245bfab56cb",
+      "size": 131605214
     },
     "1.21.1": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.1.jar",
-      "sha1": "1c544e5d81a34d5970c00e9418a71c56e0125857",
-      "size": 131644468
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.1.jar",
+      "sha1": "5ba41a6b9e3b38fe91fd8a97252efefc6404cd9f",
+      "size": 131645916
     },
     "1.21": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.21.jar",
-      "sha1": "844fb5db18d639600dc74c9c5af9c5529cf9ce3d",
-      "size": 131644465
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.21.jar",
+      "sha1": "555c6c92140212ac1f9a2f22dd6aa84c589c470a",
+      "size": 131645913
     },
     "1.20.6": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.20.6.jar",
-      "sha1": "f23a0ee6bcc91812c1a147e72708afd32480b3c8",
-      "size": 131649405
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.20.6.jar",
+      "sha1": "8c7e3dbde7a11ad492e9bc58e77ffa1fdda35da3",
+      "size": 131650853
     },
     "1.20.4": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.20.4.jar",
-      "sha1": "332f92a9cf4822262d1b49f86d379b3f02af05a9",
-      "size": 131647260
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.20.4.jar",
+      "sha1": "e28387776d7bf69ce576d5768427c54e19945f6b",
+      "size": 131648708
     },
     "1.20.1": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.20.1.jar",
-      "sha1": "5accfe87341d02eec507582f222f01b7537db2f8",
-      "size": 131657266
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.20.1.jar",
+      "sha1": "cf1a4b89947395d6bd482197b9e844cda85ac5d9",
+      "size": 131658714
     },
     "1.19.4": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.19.4.jar",
-      "sha1": "043d76678c53bb26c4a230f1e1b80f5a6df2aaf6",
-      "size": 131700865
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.19.4.jar",
+      "sha1": "b3d1abcdeaac0496873304fcf05c2e33e9ffb5e7",
+      "size": 131702314
     },
     "1.18.2": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.18.2.jar",
-      "sha1": "96199506ad1c47062c231f7935e722cdb0060234",
-      "size": 132422843
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.18.2.jar",
+      "sha1": "43e4cbb39ebac76410d48b168f21172409436420",
+      "size": 132424292
     },
     "1.17.1": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.17.1.jar",
-      "sha1": "18fb91dbdb174850eabf4e7df6067a382fce4e8c",
-      "size": 132429436
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.17.1.jar",
+      "sha1": "b4cb22a255757e5f542b6566025fc447a443537a",
+      "size": 132430886
     },
     "1.16.5": {
-      "version": "Beta 01.12b",
-      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12b/kaiser-client-1.16.5.jar",
-      "sha1": "05bc12a075ef2a3215cc2eee2740158cc475098c",
-      "size": 132442849
+      "version": "Beta 01.12c",
+      "url": "https://github.com/Z-umi/kaiser-client/releases/download/beta-01.12c/kaiser-client-1.16.5.jar",
+      "sha1": "a731cca643aedd9b8be08abaccea0738597f52f5",
+      "size": 132444300
     },
     "1.12.2": {
       "version": "Beta 01.12.",
